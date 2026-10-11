@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#14131b"><meta name="referrer" content="no-referrer">
+<title>ELF Media · Join intercom</title>
+<meta name="description" content="Join the ELF Media intercom. Enter your name, choose your role, and connect with your team.">
+<style>
+:root{color-scheme:dark;font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#14131b;color:#f4f2fa;--muted:#aaa7ba;--accent:#c5b0ff}*{box-sizing:border-box}body{margin:0;min-height:100svh;background:radial-gradient(ellipse at 50% 0,#30223f 0,transparent 55%),#14131b}main{width:min(100%,510px);margin:auto;padding:36px 22px 28px}header{display:flex;align-items:center;gap:12px;margin-bottom:30px}.mark{display:grid;place-items:center;width:44px;height:44px;border:1px solid #665276;border-radius:13px;background:#322540;color:#ded0fa;font-weight:750;font-size:13px}.brand{font-size:15px;font-weight:650;letter-spacing:.02em}.subtitle{font-size:12px;color:var(--muted);margin-top:3px}.tag{color:#cfb8f6;text-transform:uppercase;letter-spacing:.16em;font-size:11px;font-weight:700}h1{font-size:32px;letter-spacing:-.04em;margin:9px 0 10px;line-height:1.15}.intro{color:var(--muted);font-size:15px;line-height:1.6;margin:0 0 28px}.label,legend{display:block;font-size:13px;font-weight:650;margin-bottom:10px}input[type=text],input[type=password]{width:100%;border:1px solid #484353;background:#211e2a;border-radius:12px;color:#fff;font:inherit;padding:14px 15px;min-height:50px}input::placeholder{color:#91899e}input:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.field{margin-bottom:23px}fieldset{padding:0;border:0;margin:0 0 23px}legend{padding:0} .roles{display:grid;gap:9px}.role{position:relative;display:flex;align-items:center;gap:13px;padding:14px;border:1px solid #403947;border-radius:12px;background:#201c28;cursor:pointer}.role:has(input:checked){border-color:#b49bea;background:#32263f}.role input{margin:0;accent-color:#c5b0ff;width:18px;height:18px;flex-shrink:0}.role:has(input:focus-visible){outline:3px solid var(--accent);outline-offset:3px}.role-title{font-size:14px;font-weight:650}.role-description{display:block;color:var(--muted);font-size:12px;margin-top:4px;line-height:1.4}.channel{margin-left:auto;font-size:11px;color:#c9b9de;white-space:nowrap}.password-wrap{position:relative}.password-wrap input{padding-right:75px}.show{position:absolute;right:6px;top:6px;height:38px;background:transparent;border:0;color:#cfc4e2;font-size:12px;padding:0 12px;cursor:pointer}.helper{font-size:12px;color:var(--muted);line-height:1.5;margin:8px 0 0}.check{display:flex;gap:10px;font-size:13px;align-items:center;color:#c5bfd1;margin-bottom:22px}.check input{width:17px;height:17px;accent-color:var(--accent)}.join{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;background:#c5b0ff;color:#251638;border:0;border-radius:12px;padding:16px;font:inherit;font-size:15px;font-weight:750;cursor:pointer}.join:hover{background:#d3c3ff}.next{border:1px solid #3c3447;background:#201b28;border-radius:12px;padding:15px;margin:18px 0}.next strong{font-size:12px;color:#d8c9ef}.next p{font-size:13px;color:#c1b7cf;line-height:1.65;margin:8px 0 0}.error{color:#ffbcb7;font-size:13px;line-height:1.5;margin-bottom:12px}details{margin-top:22px;color:var(--muted);font-size:12px;line-height:1.6}summary{cursor:pointer;color:#bdb3cc;padding:5px 0}details p{margin:8px 0}footer{border-top:1px solid #302a39;margin-top:24px;padding-top:16px;display:flex;justify-content:space-between;font-size:11px;color:#898192}button{touch-action:manipulation} @media(max-width:360px){main{padding:25px 16px}.channel{display:none}h1{font-size:29px}}@media(prefers-reduced-motion:no-preference){.role,.join{transition:background .15s,border-color .15s}}
+</style>
+</head>
+<body><main>
+<header><span class="mark" aria-hidden="true">ELF</span><div><div class="brand">ELF Media</div><div class="subtitle">Team intercom</div></div></header>
+<p class="intro">Enter your name, choose your role, and connect with the media team.</p>
+<form id="join-form">
+<div class="field"><label class="label" for="name">Your name</label><input id="name" name="name" type="text" placeholder="Name" autocomplete="given-name" maxlength="60" required></div>
+<fieldset><legend>Your role</legend><div class="roles">
+<label class="role"><input type="radio" name="role" value="camera" checked><span><span class="role-title">Camera personnel</span><span class="role-description">Hear instructions and talk with cameras.</span></span><span class="channel">Group 1</span></label>
+<label class="role"><input type="radio" name="role" value="director"><span><span class="role-title">Video Director</span><span class="role-description">Coordinate the team across all groups.</span></span><span class="channel">All groups</span></label>
+<label class="role"><input type="radio" name="role" value="lyrics"><span><span class="role-title">Lyrics Operator</span><span class="role-description">Communicate with the team across all groups.</span></span><span class="channel">All groups</span></label>
+<label class="role"><input type="radio" name="role" value="other"><span><span class="role-title">Other</span><span class="role-description">Talk and listen in Group 6.</span></span><span class="channel">Group 6</span></label>
+</div></fieldset>
+<div class="field"><label class="label" for="password">Room password</label><div class="password-wrap"><input id="password" name="password" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" required aria-describedby="password-help"><button type="button" class="show" id="show-password" aria-label="Show room password" aria-pressed="false">Show</button></div><p class="helper" id="password-help">Use the password shared by your team leader.</p></div>
+<label class="check"><input type="checkbox" id="remember" checked>Remember my name and role on this device</label>
+<div class="next"><strong>AFTER YOU JOIN</strong><p id="instructions" aria-live="polite"></p></div>
+<p id="error" class="error" role="alert" hidden></p><button class="join" type="submit">Join intercom <span aria-hidden="true">→</span></button>
+<p class="helper" style="text-align:center">Room: ELF Media 1 · Opens Comms.cam</p>
+</form>
+<details><summary>How to talk to another team member</summary><p><strong>Group 1:</strong> Cameras · <strong>Group 2:</strong> Video Director · <strong>Group 3:</strong> Lyrics ? <strong>Group 6:</strong> Other. Video Director and Lyrics Operator can access all six groups.</p><p>In Comms, tap a group button to talk and listen there. Tap it again to leave. If your role has access to Group 3, select it to talk with Lyrics; return to your usual groups afterward.</p><p>Comms can restore previous group selections. Check the active buttons and listening icons every time you join.</p><p>Connect your headset before joining. Allow microphone access and tap START when Comms asks.</p></details>
+<footer><span>Powered by Comms.cam</span></footer>
+</main>
+<script>
+'use strict';
+const ROOM='ELF Media 1';
+const ROLES={camera:{groups:'1',listen:'1',text:'Allow microphone access, tap START, then tap Group 1 to talk. Listening to Group 1 is preselected.'},director:{groups:'1,2,3,4,5,6',listen:'1,2,3,4,5,6',text:'Allow microphone access, tap START, then select the groups you want to talk to. All six groups are available and listening to all groups is preselected.'},lyrics:{groups:'1,2,3,4,5,6',listen:'1,2,3,4,5,6',text:'Allow microphone access, tap START, then select the groups you want to talk to. All six groups are available and listening to all groups is preselected.'},other:{groups:'6',listen:'6',text:'Allow microphone access, tap START, then tap Group 6 to talk. Only Group 6 is available and listening to Group 6 is preselected.'}};
+const STORAGE='elf-media-join-v1';
+const form=document.getElementById('join-form'), nameInput=document.getElementById('name'), passwordInput=document.getElementById('password'), remember=document.getElementById('remember');
+function selectedRole(){return form.elements.role.value;}
+function updateInstructions(){document.getElementById('instructions').textContent=ROLES[selectedRole()].text;}
+function buildJoinUrl(name,role,password){
+ if(!ROLES[role])throw new Error('Please choose a role.');
+ if(!name.trim())throw new Error('Please enter your name.');
+ if(!password)throw new Error('Please enter the room password.');
+ const url=new URL('https://comms.cam/');
+ url.searchParams.set('room',ROOM);url.searchParams.set('label',name.trim());
+ url.searchParams.set('groups',ROLES[role].groups);url.searchParams.set('groupview',ROLES[role].listen);
+ url.searchParams.set('password',password);return url.href;
+}
+try{const saved=JSON.parse(localStorage.getItem(STORAGE)||'null');if(saved&&ROLES[saved.role]){nameInput.value=saved.name||'';form.elements.role.value=saved.role;}}catch{}
+form.addEventListener('change',updateInstructions);updateInstructions();
+remember.addEventListener('change',()=>{if(!remember.checked){try{localStorage.removeItem(STORAGE);}catch{}}});
+document.getElementById('show-password').addEventListener('click',function(){const visible=passwordInput.type==='password';passwordInput.type=visible?'text':'password';this.textContent=visible?'Hide':'Show';this.setAttribute('aria-label',visible?'Hide room password':'Show room password');this.setAttribute('aria-pressed',String(visible));});
+form.addEventListener('submit',event=>{event.preventDefault();const error=document.getElementById('error');try{const role=selectedRole(),name=nameInput.value.trim(),url=buildJoinUrl(name,role,passwordInput.value);try{if(remember.checked)localStorage.setItem(STORAGE,JSON.stringify({name,role}));else localStorage.removeItem(STORAGE);}catch{}passwordInput.value='';error.hidden=true;window.location.assign(url);}catch(e){error.textContent=e.message;error.hidden=false;if(!nameInput.value.trim())nameInput.focus();else passwordInput.focus();}});
+window.addEventListener('pageshow',()=>{passwordInput.value='';});
+</script></body></html>
